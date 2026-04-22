@@ -1,0 +1,8 @@
+numpy
+scikit-learn
+rapidfuzz
+rank_bm25
+torch
+transformers
+tqdm
+fire
